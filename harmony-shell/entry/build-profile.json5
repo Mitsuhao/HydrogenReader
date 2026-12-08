@@ -1,0 +1,21 @@
+{
+  apiType: 'stageMode',
+  buildOption: {
+    externalNativeOptions: {
+      path: './src/main/cpp/CMakeLists.txt',
+      abiFilters: ['arm64-v8a', 'x86_64']
+    },
+    sourceOption: {
+      workers: ['./src/main/ets/workers/ReplaceRuleWorker.ets']
+    }
+  },
+  targets: [
+    {
+      name: 'default',
+      // 产物固定命名为 hydrogenR：未签名构建输出 hydrogenR-unsigned.hap，签名后输出 hydrogenR.hap。
+      output: {
+        artifactName: 'hydrogenR'
+      }
+    }
+  ]
+}

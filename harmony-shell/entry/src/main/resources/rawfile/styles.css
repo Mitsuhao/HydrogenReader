@@ -1,0 +1,148 @@
+/* 默认浅色主题；rawfile 页面只使用本地样式。 */
+:root {
+  color-scheme: light dark;
+  --page-bg: #f5f5f5;
+  --card-bg: #ffffff;
+  --text: #222222;
+  --muted: #666666;
+  --border: #e5e5e5;
+  --accent: #176b52;
+  --accent-bg: #e8f4ef;
+  --pending: #8a5a00;
+  --error: #b3261e;
+}
+
+/* WebView 跟随系统深色模式，不使用强制反色，避免影响日后书籍图片。 */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #121212;
+    --card-bg: #1e1e1e;
+    --text: #f0f0f0;
+    --muted: #b5b5b5;
+    --border: #3a3a3a;
+    --accent: #8fd8bd;
+    --accent-bg: #17372d;
+    --pending: #ffd58a;
+    --error: #ffb4ab;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--page-bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "HarmonyOS Sans SC", "PingFang SC", sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* viewport-fit=cover 下预留系统栏安全区，全屏不等于内容被遮挡。 */
+  padding: calc(24px + env(safe-area-inset-top, 0px))
+    calc(20px + env(safe-area-inset-right, 0px))
+    calc(24px + env(safe-area-inset-bottom, 0px))
+    calc(20px + env(safe-area-inset-left, 0px));
+}
+
+.card {
+  width: min(100%, 680px);
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--card-bg);
+  box-shadow: 0 12px 36px rgb(0 0 0 / 8%);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+h1 {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.25;
+}
+
+.description,
+.note {
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.checks {
+  margin: 24px 0;
+  border-top: 1px solid var(--border);
+}
+
+.check-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.check-row dt,
+.check-row dd {
+  margin: 0;
+}
+
+.check-row dd {
+  font-weight: 700;
+  text-align: right;
+}
+
+.pass {
+  color: var(--accent);
+}
+
+.pending {
+  color: var(--pending);
+}
+
+.error {
+  color: var(--error);
+}
+
+.path-block {
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--accent-bg);
+  color: var(--accent);
+  font-size: 13px;
+}
+
+.path-block code {
+  overflow-wrap: anywhere;
+}
+
+.note {
+  margin-bottom: 0;
+  font-size: 13px;
+}
+
+@media (max-width: 420px) {
+  .card {
+    padding: 22px;
+    border-radius: 16px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}

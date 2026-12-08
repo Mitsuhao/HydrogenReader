@@ -1,0 +1,12 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "氢阅读"
+    },
+    {
+      "name": "app_codename",
+      "value": "HydrogenR"
+    }
+  ]
+}

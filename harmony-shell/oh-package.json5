@@ -1,0 +1,14 @@
+{
+  "modelVersion": "26.0.1",
+  "name": "hydrogenr",
+  "version": "0.1.1",
+  "description": "HydrogenR for HarmonyOS NEXT.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "@hadss/state_store": "^1.0.1"
+  },
+  "devDependencies": {},
+  "dynamicDependencies": {}
+}

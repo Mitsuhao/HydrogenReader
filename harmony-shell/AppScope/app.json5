@@ -1,0 +1,11 @@
+{
+  app: {
+    bundleName: 'com.hydrogen.reader',
+    vendor: 'HydrogenR',
+    versionCode: 1000001,
+    versionName: '0.1.1',
+    icon: '$media:app_icon',
+    label: '$string:app_name',
+    configuration: '$profile:configuration'
+  }
+}

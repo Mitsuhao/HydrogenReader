@@ -1,0 +1,20 @@
+# 本机路径与 IDE 状态
+local.properties
+.idea/
+.DS_Store
+
+# ohpm / Hvigor 构建产物
+oh_modules/
+node_modules/
+.hvigor/
+build/
+entry/build/
+entry/.preview/
+entry/oh_modules/
+
+# 签名与密钥不得提交
+*.p12
+*.csr
+*.cer
+*.p7b
+.cxx/

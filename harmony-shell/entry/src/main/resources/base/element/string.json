@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "氢阅读主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "氢阅读的原生阅读器主页面"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "氢阅读"
+    },
+    {
+      "name": "shelf_smart_reach_permission",
+      "value": "根据您握持手机的手调整书架续读按钮的位置。"
+    }
+  ]
+}

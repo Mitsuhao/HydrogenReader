@@ -1,0 +1,43 @@
+{
+  app: {
+    // 阶段 0 不写入个人签名；在 DevEco Studio 中生成调试签名后再运行真机。
+    signingConfigs: [],
+    products: [
+      {
+        name: 'default',
+        // 本机只有 API 26 编译 SDK；应用运行目标仍固定为 API 19。
+        compileSdkVersion: '26.0.1',
+        compatibleSdkVersion: '5.1.1(19)',
+        targetSdkVersion: '26.0.0',
+        runtimeOS: 'HarmonyOS',
+        buildOption: {
+          strictMode: {
+            useNormalizedOHMUrl: true
+          }
+        }
+      }
+    ],
+    buildModeSet: [
+      {
+        name: 'debug'
+      },
+      {
+        name: 'release'
+      }
+    ]
+  },
+  modules: [
+    {
+      name: 'entry',
+      srcPath: './entry',
+      targets: [
+        {
+          name: 'default',
+          applyToProducts: [
+            'default'
+          ]
+        }
+      ]
+    }
+  ]
+}

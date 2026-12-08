@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>氢阅读 本地容器验收</title>
+  <!-- 使用相对路径加载 rawfile 同目录 CSS，不发起任何网络请求。 -->
+  <link rel="stylesheet" href="./styles.css">
+  <!-- 普通脚本可规避本地 file/resource 协议对 ES Module 的跨域限制。 -->
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-labelledby="page-title">
+      <p class="eyebrow">氢阅读 · 阶段 1</p>
+      <h1 id="page-title">本地阅读器容器</h1>
+      <p class="description">
+        此页面来自 HAP 内置 rawfile，不依赖网络。以下结果用于验收本地资源、
+        JavaScript、DOM Storage 和系统主题适配。
+      </p>
+
+      <dl class="checks">
+        <div class="check-row">
+          <dt>rawfile 主页面</dt>
+          <dd class="pass">加载成功</dd>
+        </div>
+        <div class="check-row">
+          <dt>CSS 子资源</dt>
+          <dd id="css-status" class="pass">加载成功</dd>
+        </div>
+        <div class="check-row">
+          <dt>JavaScript</dt>
+          <dd id="js-status" class="pending">尚未执行</dd>
+        </div>
+        <div class="check-row">
+          <dt>DOM Storage</dt>
+          <dd id="storage-status" class="pending">等待检测</dd>
+        </div>
+        <div class="check-row">
+          <dt>系统主题</dt>
+          <dd id="theme-status" class="pending">等待检测</dd>
+        </div>
+      </dl>
+
+      <div class="path-block">
+        <span>当前页面地址</span>
+        <code id="page-url">等待 JavaScript 读取</code>
+      </div>
+
+      <p class="note">
+        这里的 localStorage 只写入并立即删除一个测试标记，不保存书籍、书架或阅读进度。
+      </p>
+    </section>
+  </main>
+</body>
+</html>

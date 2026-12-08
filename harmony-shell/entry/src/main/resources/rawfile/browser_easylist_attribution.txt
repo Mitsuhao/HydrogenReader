@@ -1,0 +1,10 @@
+EasyList
+Copyright The EasyList authors and contributors.
+
+This unmodified ruleset is distributed under Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0). EasyList is dual-licensed by its upstream authors. See https://easylist.to/pages/licence.html and https://creativecommons.org/licenses/by-sa/3.0/.
+
+Project: https://github.com/easylist/easylist
+Snapshot: https://easylist.to/easylist/easylist.txt
+Version: 202612051337
+Upstream commit: 26c0a33d8cf8223ac41c0f9d47a9763c0387f3f2
+SHA-256: 801012839df6cdf401db13bf2dc6360a975aef5e217bd4e6edf2a88069c5a192

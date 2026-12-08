@@ -1,0 +1,50 @@
+{
+  module: {
+    name: 'entry',
+    type: 'entry',
+    description: '$string:module_desc',
+    mainElement: 'EntryAbility',
+    deviceTypes: ['phone'],
+    deliveryWithInstall: true,
+    installationFree: false,
+    pages: '$profile:main_pages',
+    metadata: [
+      { name: 'ohos.arkui.UIMaterial.state', value: 'enable' }
+    ],
+    abilities: [
+      {
+        name: 'EntryAbility',
+        srcEntry: './ets/entryability/EntryAbility.ets',
+        description: '$string:EntryAbility_desc',
+        icon: '$media:layered_image',
+        label: '$string:EntryAbility_label',
+        startWindowIcon: '$media:app_icon',
+        startWindowBackground: '$color:start_window_background',
+        orientation: 'auto_rotation_restricted',
+        exported: true,
+        backgroundModes: ['audioPlayback', 'dataTransfer'],
+        skills: [
+          {
+            entities: ['entity.system.home'],
+            actions: ['ohos.want.action.home']
+          }
+        ]
+      }
+    ],
+    requestPermissions: [
+      {
+        // 网络请求仅需 INTERNET；系统文件选择器读取用户授权文件，不申请存储、相册或媒体权限。
+        name: 'ohos.permission.INTERNET'
+      },
+      {
+        // 音频播放及用户主动发起的书籍下载。
+        name: 'ohos.permission.KEEP_BACKGROUND_RUNNING'
+      },
+      {
+        name: 'ohos.permission.DETECT_GESTURE',
+        reason: '$string:shelf_smart_reach_permission',
+        usedScene: { abilities: ['EntryAbility'], when: 'inuse' }
+      }
+    ]
+  }
+}
